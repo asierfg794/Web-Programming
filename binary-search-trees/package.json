@@ -1,0 +1,13 @@
+{
+  "name": "odin-binary-search-trees",
+  "version": "1.0.0",
+  "description": "Binary Search Trees assignment for The Odin Project",
+  "main": "src/driver.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0",
+    "start": "live-server ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}

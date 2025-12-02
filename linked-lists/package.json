@@ -1,0 +1,14 @@
+{
+  "name": "linked-lists",
+  "version": "1.0.0",
+  "description": "Linked List implementation in JavaScript",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node main.js"
+  },
+  "keywords": ["linked-list", "data-structures", "algorithms"],
+  "author": "",
+  "license": "ISC"
+}

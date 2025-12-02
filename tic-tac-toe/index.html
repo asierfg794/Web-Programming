@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tic Tac Toe</h1>
+        
+        <div class="setup-screen" id="setupScreen">
+            <div class="input-group">
+                <label for="player1Name">Player 1 (X):</label>
+                <input type="text" id="player1Name" placeholder="Player 1 Name" maxlength="15">
+            </div>
+            <div class="input-group">
+                <label for="player2Name">Player 2 (O):</label>
+                <input type="text" id="player2Name" placeholder="Player 2 Name" maxlength="15">
+            </div>
+            <button id="startBtn">Start Game</button>
+        </div>
+
+        <div class="game-screen hidden" id="gameScreen">
+            <div class="game-info">
+                <div class="current-player" id="currentPlayer"></div>
+            </div>
+            
+            <div class="gameboard" id="gameboard">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <div class="result-message hidden" id="resultMessage"></div>
+            
+            <div class="game-controls">
+                <button id="restartBtn">Restart Game</button>
+                <button id="newGameBtn">New Game</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

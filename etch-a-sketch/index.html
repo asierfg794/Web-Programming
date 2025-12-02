@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch-a-Sketch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🎨 Etch-a-Sketch</h1>
+        <p>Hover over the grid to draw!</p>
+    </div>
+
+    <div class="controls">
+        <button id="reset-btn" class="btn">New Grid</button>
+        <button id="clear-btn" class="btn">Clear</button>
+        <button id="classic-btn" class="btn mode-btn active">Classic Mode</button>
+        <button id="rainbow-btn" class="btn mode-btn">Rainbow Mode</button>
+        <button id="darken-btn" class="btn mode-btn">Darken Mode</button>
+        <button id="eraser-btn" class="btn mode-btn">Eraser</button>
+    </div>
+
+    <div class="info">
+        <span id="grid-size">Grid: 16 x 16</span>
+    </div>
+
+    <div id="container" class="container">
+        <!-- Grid will be generated here by JavaScript -->
+    </div>
+
+    <div class="footer">
+        <p>Click "New Grid" to change size (max 100x100)</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

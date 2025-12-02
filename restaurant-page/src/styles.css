@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #2c3e50;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+nav button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav button:hover {
+    background-color: #c0392b;
+}
+
+nav button.active {
+    background-color: #27ae60;
+}
+
+#content {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.home-container {
+    text-align: center;
+}
+
+.home-container h1 {
+    color: #2c3e50;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.home-container .hero-image {
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    background-color: #e74c3c;
+    margin: 2rem auto;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.home-container p {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+    margin: 1rem 0;
+}
+
+.menu-container h2 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.menu-item {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-item h3 {
+    color: #e74c3c;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.menu-item p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.menu-item .price {
+    color: #27ae60;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.contact-container h2 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.contact-info {
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #555;
+}
+
+.contact-info p {
+    margin: 1rem 0;
+}
+
+.contact-info strong {
+    color: #e74c3c;
+}

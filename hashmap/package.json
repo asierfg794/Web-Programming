@@ -1,0 +1,14 @@
+{
+  "name": "hashmap-project",
+  "version": "1.0.0",
+  "description": "HashMap and HashSet implementation in JavaScript",
+  "main": "test.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node test.js"
+  },
+  "keywords": ["hashmap", "hashset", "data-structures", "hash-table"],
+  "author": "",
+  "license": "ISC"
+}

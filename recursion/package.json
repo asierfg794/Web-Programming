@@ -1,0 +1,15 @@
+{
+  "name": "recursion-project",
+  "version": "1.0.0",
+  "description": "Fibonacci and Merge Sort using recursion",
+  "main": "fibonacci.js",
+  "type": "module",
+  "scripts": {
+    "fibonacci": "node fibonacci.js",
+    "mergesort": "node mergeSort.js",
+    "test": "node fibonacci.js && echo '\n' && node mergeSort.js"
+  },
+  "keywords": ["recursion", "fibonacci", "mergesort", "algorithms"],
+  "author": "",
+  "license": "ISC"
+}
